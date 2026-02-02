@@ -1,0 +1,21 @@
+Để kết nối thư mục local đã có git init (đã khởi tạo git) với một Repository (repo) trên GitHub, bạn cần tạo repository mới trên website, sau đó dùng lệnh git remote add origin để liên kết, commit các file hiện có và push lên. Dưới đây là các bước chi tiết:
+Các bước thực hiện
+Tạo Repository trên GitHub: Truy cập GitHub, tạo repo mới (không khởi tạo README/License/Gitignore để tránh xung đột).
+Mở Terminal/Git Bash tại thư mục của bạn.
+Liên kết với GitHub (Remote): Chạy lệnh:
+bash
+git remote add origin https://github.com/username/ten-repo.git
+# Thay link bằng repo của bạn [2]
+Thêm và commit file:
+bash
+git add .
+git commit -m "Khởi tạo dự án lần đầu" [2]
+Đẩy code lên GitHub (Push):
+bash
+git push -u origin main
+# Nếu nhánh chính của bạn là master, hãy dùng: git push -u origin master [2]
+ 
+Các lệnh kiểm tra
+Kiểm tra kết nối remote: git remote -v
+Kiểm tra trạng thái: git status
+Nếu gặp lỗi về branch, hãy chắc chắn rằng tên nhánh ở local (main hoặc master) khớp với thiết lập trên GitHub.
